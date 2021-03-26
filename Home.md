@@ -9,6 +9,6 @@ _Design Questions:_
 - If you were to add anything to this experience what would it be?
 - Would you like to see this as a game with a loss state or would that just take away from a calming experience?  
 
-#Design Journal#
+## Design Journal 
 
 I made this prototype with the intent of seeing if not doing much in a game can keep the players engaged as well as calm.  I expected people to tell me that they would like more of a challenge with the game and that there should be some sort of stress factor to make it engaging.  Most testers gave the idea of doing beatmapping to the music.  Another tester mentioned that having a game mode where there is no game but just watch the street go by with no music would be a nice touch for giving the player freedom to have a calming experience on request.  As far as I could tell the lights were not distracting and added a nice environment for players.  I will most likely be choosing this prototype to further develop on.  I would make the improvements of adding a score, beatmapping and a way for colors to change depending on the beat of the song.  I also really like the idea of giving the player the freedom of playing the game without consequence where the purpose is to calm down and watch the street go by to the music.  Overall I really enjoyed creating a never-ending road to play with.  
