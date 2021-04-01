@@ -1,3 +1,13 @@
+# Iterative Prototype
+
+* Does having beatmapping make the game more satisfying to player?
+* Does missing a block give you stress?
+* How do the controls for moving left to right feel?  Is it too fast?
+* What else would you like to see in the game? Colors changing, more songs, etc.
+* How do you see the player being able to loose in this game?
+
+
+
 # Prototype 3
 
 _Design Questions:_
