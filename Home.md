@@ -6,6 +6,9 @@
 * What else would you like to see in the game? Colors changing, more songs, etc.
 * How do you see the player being able to loose in this game?
 
+## Design Journal
+During playtesting it seemed as though the testers enjoyed having the pick ups following the beat of the music in the scene.  I was surprised during a live playtest to see that the player chose to avoid the red blocks at first thinking they were to be avoided.  She suggested having a score in the scene as well as having more instruction in the beginning would help.  As I did not yet finish the beatmap for the full song, testers expressed ways to let them know when the map is done.  Having an indication to pick up the red cubes as well as finishing the beatmapping for a song will be the next step of the iteration of this prototype.  
+
 
 
 # Prototype 3
